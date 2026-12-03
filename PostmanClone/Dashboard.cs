@@ -1,8 +1,8 @@
 namespace PostmanClone;
 
-public partial class FrmMain : Form
+public partial class Dashboard : Form
 {
-    public FrmMain()
+    public Dashboard()
     {
         InitializeComponent();
     }

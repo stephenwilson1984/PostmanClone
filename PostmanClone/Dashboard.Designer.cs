@@ -1,6 +1,6 @@
 ﻿namespace PostmanClone;
 
-partial class FrmMain
+partial class Dashboard
 {
     /// <summary>
     ///  Required designer variable.
@@ -30,12 +30,14 @@ partial class FrmMain
     {
         SuspendLayout();
         // 
-        // FrmMain
+        // Dashboard
         // 
-        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleDimensions = new SizeF(9F, 21F);
         AutoScaleMode = AutoScaleMode.Font;
         ClientSize = new Size(1008, 729);
-        Name = "FrmMain";
+        Font = new Font("Segoe UI", 12F);
+        Margin = new Padding(4, 4, 4, 4);
+        Name = "Dashboard";
         StartPosition = FormStartPosition.CenterScreen;
         Text = "Postman Clone";
         ResumeLayout(false);
