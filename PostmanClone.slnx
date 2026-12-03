@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PostmanClone.Library/PostmanClone.Library.csproj" />
+  <Project Path="PostmanClone/PostmanClone.csproj" />
+</Solution>
